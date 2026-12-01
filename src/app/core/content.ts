@@ -68,11 +68,11 @@ export interface Content {
 
 const en: Content = {
   meta: {
-    title: 'Ibrahim Mohammed — Senior Front-End & Full-Stack Web Developer (Angular · React · .NET · Spring) | Cairo, Egypt',
+    title: 'Ibrahim Rabah (Ibrahim Mohammed) — Senior Front-End & Full-Stack Developer | Cairo, Egypt',
     description:
-      'Ibrahim Mohammed (إبراهيم محمد) is a Senior Front-End Developer at Data Gear and a freelance full-stack developer in Cairo, Egypt. Angular, React, .NET and Java Spring. E-commerce stores, healthcare platforms, dashboards and bilingual Arabic/English websites.',
+      'Ibrahim Mohammed Rabah — Ibrahim Rabah (إبراهيم رباح / إبراهيم محمد) — is a Senior Front-End Developer at Data Gear and a freelance full-stack developer in Cairo, Egypt. Angular, React, .NET and Java Spring. E-commerce stores, healthcare platforms, dashboards and bilingual Arabic/English websites.',
     keywords:
-      'Ibrahim Mohammed, إبراهيم محمد, Ibrahim Rabah, senior frontend developer Egypt, Angular developer Cairo, React developer Egypt, full stack developer Egypt, .NET developer, Java Spring developer, freelance web developer Egypt, e-commerce developer, Arabic RTL website developer, Data Gear',
+      'Ibrahim Rabah, Ibrahim Mohammed, Ibrahim Mohammed Rabah, إبراهيم رباح, إبراهيم محمد, إبراهيم محمد رباح, senior frontend developer Egypt, Angular developer Cairo, React developer Egypt, full stack developer Egypt, .NET developer, Java Spring developer, freelance web developer Egypt, e-commerce developer, Arabic RTL website developer, Data Gear',
     locale: 'en_US',
   },
   nav: [
@@ -115,7 +115,7 @@ const en: Content = {
     title: 'Engineer by trade,',
     titleAccent: 'designer at heart.',
     paragraphs: [
-      "I'm Ibrahim — a Senior Front-End Developer based in Maadi, Cairo. By day I build regulatory and financial-crime platforms at Data Gear, a global RegTech company. Outside of it, I run freelance projects end-to-end with my own team: from the first idea and UI to the API, database and launch.",
+      "I'm Ibrahim Mohammed Rabah (Ibrahim Rabah) — a Senior Front-End Developer based in Maadi, Cairo. By day I build regulatory and financial-crime platforms at Data Gear, a global RegTech company. Outside of it, I run freelance projects end-to-end with my own team: from the first idea and UI to the API, database and launch.",
       'I care about the details people feel but rarely notice: pages that load instantly, layouts that look perfect on a 320px phone, Arabic typography that feels native, and code that the next developer will thank you for.',
       'I have shipped healthcare platforms, many e-commerce stores, enterprise dashboards and company websites — and I built a reusable e-commerce engine that lets me launch a new store for a client in a fraction of the usual time and cost.',
     ],
@@ -305,7 +305,7 @@ const en: Content = {
     title: 'Questions,',
     titleAccent: 'answered.',
     items: [
-      { q: 'Who is Ibrahim Mohammed?', a: 'Ibrahim Mohammed (إبراهيم محمد) is a Senior Front-End Developer at Data Gear and a freelance full-stack web developer based in Cairo, Egypt. He builds e-commerce stores, healthcare platforms, dashboards and bilingual Arabic/English websites with Angular, React, .NET and Java Spring.' },
+      { q: 'Who is Ibrahim Rabah (Ibrahim Mohammed)?', a: 'Ibrahim Mohammed Rabah — Ibrahim Rabah (إبراهيم رباح / إبراهيم محمد) — is a Senior Front-End Developer at Data Gear and a freelance full-stack web developer based in Cairo, Egypt. He builds e-commerce stores, healthcare platforms, dashboards and bilingual Arabic/English websites with Angular, React, .NET and Java Spring.' },
       { q: 'Are you available for freelance projects?', a: 'Yes. I work with my team on freelance projects for clients in Egypt, the Gulf and worldwide. Message me on WhatsApp or LinkedIn with a short description and I will reply with next steps.' },
       { q: 'Can you build both the front end and the back end?', a: 'Yes — full-stack. Angular or React on the front end, and .NET (ASP.NET Core) or Java Spring Boot on the back end with SQL databases.' },
       { q: 'Do you build Arabic websites with RTL support?', a: 'Absolutely. Most of my projects are bilingual Arabic/English with complete right-to-left layouts, Arabic typography and SEO for both languages.' },
@@ -333,11 +333,11 @@ const en: Content = {
 
 const ar: Content = {
   meta: {
-    title: 'إبراهيم محمد — مطوّر واجهات أمامية أول ومطوّر Full-Stack (Angular · React · .NET · Spring) | القاهرة، مصر',
+    title: 'إبراهيم رباح (إبراهيم محمد) — مطوّر واجهات أمامية أول ومطوّر Full-Stack | القاهرة، مصر',
     description:
-      'إبراهيم محمد (Ibrahim Mohammed) مطوّر واجهات أمامية أول في شركة Data Gear ومطوّر Full-Stack مستقل في القاهرة، مصر. Angular و React و .NET و Java Spring. متاجر إلكترونية، منصات رعاية صحية، لوحات تحكم ومواقع ثنائية اللغة عربي/إنجليزي.',
+      'إبراهيم محمد رباح — إبراهيم رباح (Ibrahim Rabah / Ibrahim Mohammed) — مطوّر واجهات أمامية أول في شركة Data Gear ومطوّر Full-Stack مستقل في القاهرة، مصر. Angular و React و .NET و Java Spring. متاجر إلكترونية، منصات رعاية صحية، لوحات تحكم ومواقع ثنائية اللغة عربي/إنجليزي.',
     keywords:
-      'إبراهيم محمد, Ibrahim Mohammed, مطور ويب مصر, مطور Angular القاهرة, مطور React مصر, مطور فول ستاك, مطور .NET, مبرمج متاجر إلكترونية, عمل حر برمجة مواقع, تصميم مواقع عربي إنجليزي, Data Gear',
+      'إبراهيم رباح, إبراهيم محمد, إبراهيم محمد رباح, Ibrahim Rabah, Ibrahim Mohammed, مطور ويب مصر, مطور Angular القاهرة, مطور React مصر, مطور فول ستاك, مطور .NET, مبرمج متاجر إلكترونية, عمل حر برمجة مواقع, تصميم مواقع عربي إنجليزي, Data Gear',
     locale: 'ar_EG',
   },
   nav: [
@@ -380,7 +380,7 @@ const ar: Content = {
     title: 'مهندس بالمهنة،',
     titleAccent: 'ومصمّم بالشغف.',
     paragraphs: [
-      'أنا إبراهيم — مطوّر واجهات أمامية أول مقيم في المعادي، القاهرة. أعمل في شركة Data Gear العالمية المتخصصة في حلول RegTech على بناء منصات الامتثال ومكافحة الجرائم المالية. وبجانب ذلك أدير مشاريع العمل الحر بالكامل مع فريقي: من الفكرة والتصميم حتى الـ API وقاعدة البيانات والإطلاق.',
+      'أنا إبراهيم محمد رباح (إبراهيم رباح) — مطوّر واجهات أمامية أول مقيم في المعادي، القاهرة. أعمل في شركة Data Gear العالمية المتخصصة في حلول RegTech على بناء منصات الامتثال ومكافحة الجرائم المالية. وبجانب ذلك أدير مشاريع العمل الحر بالكامل مع فريقي: من الفكرة والتصميم حتى الـ API وقاعدة البيانات والإطلاق.',
       'أهتم بالتفاصيل التي يشعر بها المستخدم دون أن يلاحظها: صفحات تفتح فورًا، تصميم مثالي حتى على شاشة 320px، خطوط عربية تبدو طبيعية، وكود نظيف يشكرك عليه المطوّر التالي.',
       'نفّذت منصات رعاية صحية، والعديد من المتاجر الإلكترونية، ولوحات تحكم للشركات ومواقع تعريفية — وبنيت محرّك متاجر إلكترونية قابلًا لإعادة الاستخدام يتيح لي إطلاق متجر جديد لأي عميل في جزء بسيط من الوقت والتكلفة المعتادين.',
     ],
@@ -570,7 +570,7 @@ const ar: Content = {
     title: 'أسئلة،',
     titleAccent: 'وإجاباتها.',
     items: [
-      { q: 'من هو إبراهيم محمد؟', a: 'إبراهيم محمد (Ibrahim Mohammed) مطوّر واجهات أمامية أول في شركة Data Gear ومطوّر ويب Full-Stack مستقل مقيم في القاهرة، مصر. يبني متاجر إلكترونية ومنصات رعاية صحية ولوحات تحكم ومواقع ثنائية اللغة عربي/إنجليزي باستخدام Angular و React و .NET و Java Spring.' },
+      { q: 'من هو إبراهيم رباح (إبراهيم محمد)؟', a: 'إبراهيم محمد رباح — إبراهيم رباح (Ibrahim Rabah / Ibrahim Mohammed) — مطوّر واجهات أمامية أول في شركة Data Gear ومطوّر ويب Full-Stack مستقل مقيم في القاهرة، مصر. يبني متاجر إلكترونية ومنصات رعاية صحية ولوحات تحكم ومواقع ثنائية اللغة عربي/إنجليزي باستخدام Angular و React و .NET و Java Spring.' },
       { q: 'هل أنت متاح لمشاريع العمل الحر؟', a: 'نعم. أعمل مع فريقي على مشاريع حرة لعملاء في مصر والخليج وحول العالم. راسلني على واتساب أو لينكدإن بوصف مختصر وسأرد عليك بالخطوات التالية.' },
       { q: 'هل تستطيع بناء الواجهة الأمامية والخلفية معًا؟', a: 'نعم — Full-Stack. ‏Angular أو React في الواجهة، و .NET (ASP.NET Core) أو Java Spring Boot في الخلفية مع قواعد بيانات SQL.' },
       { q: 'هل تبني مواقع عربية تدعم الاتجاه من اليمين لليسار؟', a: 'بالتأكيد. معظم مشاريعي ثنائية اللغة عربي/إنجليزي بتخطيط RTL كامل وخطوط عربية وسيو للغتين.' },
