@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ibrahim Rabah</title>
+  <meta name="description" content="Ibrahim Rabah — Software developer. Faculty of Computers & Information, Assiut University.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%232563eb'/><text x='50' y='66' font-size='48' font-family='Arial' font-weight='700' fill='white' text-anchor='middle'>IR</text></svg>">
+  <style>
+    :root {
+      --bg: #ffffff;
+      --bg-soft: #f4f6fa;
+      --text: #0f172a;
+      --muted: #5b6475;
+      --border: #e3e7ee;
+      --accent: #2563eb;
+      --accent-soft: #e8efff;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) {
+        --bg: #0b0f17;
+        --bg-soft: #131926;
+        --text: #e7ebf3;
+        --muted: #98a2b5;
+        --border: #222b3b;
+        --accent: #6b9bff;
+        --accent-soft: #17223a;
+      }
+    }
+    :root[data-theme="dark"] {
+      --bg: #0b0f17;
+      --bg-soft: #131926;
+      --text: #e7ebf3;
+      --muted: #98a2b5;
+      --border: #222b3b;
+      --accent: #6b9bff;
+      --accent-soft: #17223a;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.6;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .wrap { max-width: 880px; margin: 0 auto; padding: 0 16px; }
+
+    nav {
+      position: sticky; top: 0; z-index: 10;
+      background: color-mix(in srgb, var(--bg) 85%, transparent);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+    nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 56px; }
+    nav .logo { font-weight: 700; color: var(--text); }
+    nav ul { display: flex; gap: 20px; list-style: none; margin: 0; padding: 0; }
+    nav ul a { color: var(--muted); font-size: 15px; }
+    nav ul a:hover { color: var(--text); text-decoration: none; }
+    #theme {
+      background: none; border: 1px solid var(--border); color: var(--text);
+      border-radius: 8px; width: 34px; height: 34px; cursor: pointer; font-size: 16px;
+    }
+
+    header { padding: 88px 0 64px; }
+    .hello { color: var(--accent); font-weight: 600; margin: 0 0 8px; }
+    h1 { font-size: clamp(36px, 7vw, 56px); line-height: 1.1; margin: 0 0 16px; letter-spacing: -0.02em; }
+    .lead { font-size: 19px; color: var(--muted); max-width: 620px; margin: 0 0 28px; }
+    .buttons { display: flex; flex-wrap: wrap; gap: 12px; }
+    .btn {
+      display: inline-block; padding: 10px 18px; border-radius: 10px; font-weight: 600;
+      border: 1px solid var(--border); color: var(--text);
+    }
+    .btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+    .btn:hover { text-decoration: none; opacity: .9; }
+
+    section { padding: 56px 0; border-top: 1px solid var(--border); }
+    h2 { font-size: 26px; margin: 0 0 24px; }
+    p { margin: 0 0 14px; }
+
+    .skills { display: flex; flex-wrap: wrap; gap: 8px; padding: 0; list-style: none; margin: 0; }
+    .skills li {
+      background: var(--accent-soft); color: var(--accent);
+      padding: 6px 12px; border-radius: 999px; font-size: 14px; font-weight: 500;
+    }
+
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 16px; }
+    .card {
+      background: var(--bg-soft); border: 1px solid var(--border); border-radius: 14px;
+      padding: 20px; display: flex; flex-direction: column;
+    }
+    .card h3 { margin: 0 0 8px; font-size: 18px; }
+    .card p { color: var(--muted); font-size: 15px; flex: 1; }
+    .tags { font-size: 13px; color: var(--muted); margin-bottom: 12px; }
+    .card .links { display: flex; gap: 14px; font-size: 14px; font-weight: 600; }
+
+    .timeline { list-style: none; padding: 0; margin: 0; }
+    .timeline li { padding-left: 20px; border-left: 2px solid var(--border); padding-bottom: 20px; position: relative; }
+    .timeline li::before {
+      content: ""; position: absolute; left: -7px; top: 6px;
+      width: 12px; height: 12px; border-radius: 50%; background: var(--accent);
+    }
+    .timeline .when { color: var(--muted); font-size: 14px; }
+    .timeline strong { display: block; }
+
+    footer { padding: 32px 0 48px; color: var(--muted); font-size: 14px; border-top: 1px solid var(--border); }
+
+    @media (max-width: 560px) {
+      nav ul { display: none; }
+      header { padding: 56px 0 40px; }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="wrap">
+      <a class="logo" href="#">Ibrahim Rabah</a>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button id="theme" aria-label="Toggle theme">◐</button>
+    </div>
+  </nav>
+
+  <header>
+    <div class="wrap">
+      <p class="hello">Hi, I'm</p>
+      <h1>Ibrahim Rabah</h1>
+      <!-- EDIT: one sentence about what you do -->
+      <p class="lead">Software developer from Egypt. I studied at the Faculty of Computers &amp; Information, Assiut University, and I like building clean, useful software.</p>
+      <div class="buttons">
+        <a class="btn primary" href="#projects">See my work</a>
+        <a class="btn" href="https://github.com/IbrahimRabah" target="_blank" rel="noopener">GitHub</a>
+        <!-- EDIT: put your CV file (cv.pdf) in the repo, then remove the comment marks below -->
+        <!-- <a class="btn" href="cv.pdf" target="_blank">Download CV</a> -->
+      </div>
+    </div>
+  </header>
+
+  <section id="about">
+    <div class="wrap">
+      <h2>About me</h2>
+      <!-- EDIT: write 2-3 sentences about yourself -->
+      <p>I'm a developer who enjoys turning ideas into working products. I care about writing readable code, learning new tools, and solving real problems.</p>
+      <p>Skills and tools I work with:</p>
+      <!-- EDIT: add or remove skills -->
+      <ul class="skills">
+        <li>C#</li>
+        <li>.NET</li>
+        <li>JavaScript</li>
+        <li>SQL</li>
+        <li>HTML &amp; CSS</li>
+        <li>Git &amp; GitHub</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="wrap">
+      <h2>Projects</h2>
+      <!-- EDIT: copy a <div class="card"> block for each project -->
+      <div class="grid">
+        <div class="card">
+          <h3>Project one</h3>
+          <p>Short description of what this project does and the problem it solves.</p>
+          <div class="tags">C# · .NET · SQL Server</div>
+          <div class="links">
+            <a href="https://github.com/IbrahimRabah" target="_blank" rel="noopener">Code</a>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Project two</h3>
+          <p>Short description of what this project does and the problem it solves.</p>
+          <div class="tags">JavaScript · HTML · CSS</div>
+          <div class="links">
+            <a href="https://github.com/IbrahimRabah" target="_blank" rel="noopener">Code</a>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Project three</h3>
+          <p>Short description of what this project does and the problem it solves.</p>
+          <div class="tags">Python · API</div>
+          <div class="links">
+            <a href="https://github.com/IbrahimRabah" target="_blank" rel="noopener">Code</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="wrap">
+      <h2>Experience &amp; education</h2>
+      <!-- EDIT: add your jobs and dates -->
+      <ul class="timeline">
+        <li>
+          <span class="when">Present</span>
+          <strong>Software Developer</strong>
+          <span>Company name</span>
+        </li>
+        <li>
+          <span class="when">Year – Year</span>
+          <strong>Faculty of Computers &amp; Information</strong>
+          <span>Assiut University</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <h2>Contact</h2>
+      <p>Want to work together or just say hi? Reach me here:</p>
+      <!-- EDIT: add your LinkedIn link and a public email if you want -->
+      <div class="buttons">
+        <a class="btn primary" href="https://github.com/IbrahimRabah" target="_blank" rel="noopener">GitHub</a>
+        <!-- <a class="btn" href="https://www.linkedin.com/in/YOUR-NAME" target="_blank" rel="noopener">LinkedIn</a> -->
+        <!-- <a class="btn" href="mailto:you@example.com">Email</a> -->
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">© <span id="year"></span> Ibrahim Rabah</div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const root = document.documentElement;
+    try {
+      const saved = localStorage.getItem('theme');
+      if (saved) root.setAttribute('data-theme', saved);
+    } catch (e) {}
+    document.getElementById('theme').addEventListener('click', () => {
+      const current = root.getAttribute('data-theme') ||
+        (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      const next = current === 'dark' ? 'light' : 'dark';
+      root.setAttribute('data-theme', next);
+      try { localStorage.setItem('theme', next); } catch (e) {}
+    });
+  </script>
+</body>
+</html>
